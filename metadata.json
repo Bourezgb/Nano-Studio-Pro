@@ -1,0 +1,6 @@
+{
+  "name": "Echorouk Nano Studio Pro",
+  "description": "Elite image prompt generator and production suite for Echorouk Online, featuring full-stack server-side news analysis and AI-focused asset generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

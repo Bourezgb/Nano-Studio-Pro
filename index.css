@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-echorouk-orange: #F37021;
+}
+
+.echorouk-orange {
+  color: #F37021;
+}
+
+.bg-echorouk-orange {
+  background-color: #F37021;
+}
+
+.border-echorouk-orange {
+  border-color: #F37021;
+}
