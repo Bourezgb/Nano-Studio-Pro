@@ -209,9 +209,10 @@ const PORT = 3000;
 async function start() {
   if (process.env.NODE_ENV === 'production') {
     // Serve production static assets from dist
-    app.use(express.static(path.join(__dirname, 'dist')));
+    const distPath = path.join(process.cwd(), 'dist');
+    app.use(express.static(distPath));
     app.get('*', (req, res) => {
-      res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+      res.sendFile(path.join(distPath, 'index.html'));
     });
   } else {
     // Dynamically load Vite dev server middleware
